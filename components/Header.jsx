@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function Header(){return <header className="topbar"><div className="container nav"><Link href="/" className="logo">ℝ | RIDHVICK<sup>®</sup><small>APPARELS</small></Link><nav className="navlinks"><Link href="/">Home</Link><Link href="/about">About</Link><Link href="/#brands">Our Brands⌄</Link><Link href="/manufacturing">Manufacturing</Link><Link href="/catalogue">Product Catalogue</Link><Link href="/contact">Contact</Link></nav><Link className="btn" href="/contact">✉ B2B Enquiry</Link></div></header>}
