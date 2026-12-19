@@ -17,8 +17,10 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@types/react": "19.3.4",
+    "@types/node": "^20.19.43",
+    "@types/react": "^18.3.33",
     "eslint": "^8.57.1",
-    "eslint-config-next": "14.2.21"
+    "eslint-config-next": "14.2.21",
+    "typescript": "^5.9.3"
   }
 }
